@@ -3,7 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MiaoQian · Feline Oracle</title>
+<title>MiaoQian 喵签 · 宠物占卜抽签工具 | 为猫狗抽一支签</title>
+<meta name="description" content="MiaoQian 喵签是一个宠物占卜工具：为猫、狗、兔等宠物抽一支签，签文包含签等、签诗、解签与宜忌。支持中英日韩法西六种语言。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://felinemoon.com/assets/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MiaoQian 喵签 · 宠物占卜抽签工具">
+<meta property="og:description" content="为你的宠物抽一支签。签文包含签等、签诗、解签与宜忌。">
+<meta property="og:url" content="https://felinemoon.com/assets/">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#1a1218;--card:#2a1f28;--accent:#ff6b8a;--text:#f5eef2;--muted:#a89aaa}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -11,9 +19,9 @@ body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:v
 h1{font-size:2rem;margin-bottom:4px}
 .sub{color:var(--muted);margin-bottom:24px;font-size:.9rem}
 .pet-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px;width:100%;max-width:400px}
-.pet-btn{background:var(--card);border:2px solid transparent;border-radius:16px;padding:12px 8px;cursor:pointer;text-align:center;transition:.2s;font-size:.85rem}
+.pet-btn{background:var(--card);border:2px solid transparent;border-radius:16px;padding:18px 8px;min-height:96px;cursor:pointer;text-align:center;transition:.2s;font-size:.95rem;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
 .pet-btn.active{border-color:var(--accent);background:#3a2530}
-.pet-btn .emoji{font-size:2rem;display:block;margin-bottom:4px}
+.pet-btn .emoji{font-size:2.4rem;display:block;margin-bottom:6px}
 #result{width:100%;max-width:400px;background:var(--card);border-radius:20px;padding:24px;display:none}
 #result.show{display:block;animation:fadeIn .4s}
 @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
@@ -114,6 +122,40 @@ h1{font-size:2rem;margin-bottom:4px}
 <div class="codex" id="codex" style="margin-top:24px"></div>
 <p style="margin-top:12px;font-size:.75rem;color:var(--muted)" id="codexLabel"></p>
 
+<!-- ========== 静态正文（供搜索引擎抓取） ========== -->
+<section lang="zh-CN" style="max-width:720px;margin:0 auto;padding:56px 20px 72px;color:var(--text);line-height:1.85;font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <h2 style="font-size:1.6rem;line-height:1.4;margin:0 0 16px">宠物占卜是什么？一份关于宠物签文的完整说明</h2>
+
+  <p>MiaoQian 是一个宠物占卜工具。你替家里的猫、狗、兔或仓鼠抽一支签，签上写着一段诗、一句断语、一条建议。它不预测未来，它的作用是帮你把模糊的担心讲清楚。</p>
+
+  <h3 style="font-size:1.2rem;margin:32px 0 10px">怎么用</h3>
+  <ol style="padding-left:22px">
+    <li style="margin-bottom:10px"><strong>选一只宠物</strong>——从 Mochi、Max、Peanut 等角色里挑一个。</li>
+    <li style="margin-bottom:10px"><strong>想一件具体的事</strong>——比如「它最近为什么不爱吃饭」。一次只问一件，问题越具体，签文越有用。</li>
+    <li style="margin-bottom:10px"><strong>抽一支签</strong>——点一下宠物按钮即可，不用注册。按钮做得很大，小宠物用爪子轻碰也能触发。</li>
+  </ol>
+
+  <h3 style="font-size:1.2rem;margin:32px 0 10px">一支签由哪几部分组成</h3>
+  <p><strong>签等</strong>分大吉、吉、中、小吉、凶五档，只表示这段时期的顺逆倾向，不是好坏判决。<strong>签诗</strong>用意象说话，不直接告诉你该做什么。<strong>解签</strong>把签诗翻译成与宠物相关的语言，同一支签问感情、问工作、问财运、问健康，解出来的重点完全不同。<strong>宠物开口</strong>那一段，是角色用自己口吻说的一句话。</p>
+
+  <h3 style="font-size:1.2rem;margin:32px 0 10px">常见问题</h3>
+  <p><strong>宠物占卜准吗？</strong><br>它的作用是帮你把模糊的担心整理成具体问题，不用于预测结果或替代兽医诊断。</p>
+  <p><strong>小宠物自己按按钮，算数吗？</strong><br>算数。把设备平放，让它用肉垫轻碰按钮即可，猫爪、狗爪、兔爪都可以。</p>
+  <p><strong>抽到「凶」怎么办？</strong><br>「凶」表示这段时间宜放慢节奏、减少变动，并非坏事预兆。重点看解签里的建议，而不是签等本身。</p>
+  <p><strong>照片出签会上传我的照片吗？</strong><br>不会。照片只在你的浏览器里读取，不上传到任何服务器。</p>
+</section>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication",
+"name":"MiaoQian 喵签",
+"url":"https://felinemoon.com/assets/",
+"applicationCategory":"LifestyleApplication",
+"operatingSystem":"Web",
+"inLanguage":["en","zh-CN","ja","ko","fr","es"],
+"description":"宠物占卜工具：为猫、狗、兔等宠物抽签，签文包含签等、签诗、解签与宜忌。",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+
 <script>
 /* ============ i18n ============ */
 const LANGS={
@@ -180,7 +222,7 @@ en:{love:'Love blooms like spring flowers. A special person is about to appear i
 zh:{love:'桃花朵朵开，贵人在侧。感情有进展，旧情难忘的新人悄悄入眼，别急着否定缘分。',work:'才华被看见，升职或新项目机会浮出水面。别闷头干，该开口时开口，贵人就在隔壁工位。',money:'财运抬头，意外进账的概率变大。钱包在膨胀，但别急着炫耀，先攒一波。',health:'身心舒展，是该动起来的时候。晨跑、瑜伽、公园散步，挑一个就坚持。'},
 ja:{love:'花のように愛が咲く。特別なお相手の影が見え始めます。運命がそっと糸を紡いでいる。',work:'実力が目立つ時期。昇格や新しい案件の兆し。黙々とやるだけなく、声を出す勇気が鍵。',money:'金運が上昇。思わぬ臨時収入の可能性。浪費には注意しつつ、たまのご褒美は OK。',health:'心も体も調子良し。公園を歩くだけで元気が蘇る。'},
 ko:{love:'봄꽃처럼 사랑이 피어납니다. 특별한 상대의 실루엣이 보이기 시작해요. 인연이 조용히 스며들고 있어요.',work:'실력이 빛을 발하는 시기. 승진이나 새로운 프로젝트의 신호예요. 말없이만 하지 말고, 입을 열 땐 과감히 열어요.',money:'재물운이 상승 중이에요. 예상치 못한 수입의 가능성도 있어요. 탕비는 조심하되, 가끔의 보상쯤은 괜찮아요.',health:'몸도 마음도 편안한 상태예요. 움직여야 할 때예요 — 아침 러닝, 요가, 공원 산책, 하나 골라 꾸준히 해보세요.'},
-fr:{love:'L’amour s’ouvre comme une fleur de printemps. Une personne spéciale approche, et le destin tisse un fil nouveau.',work:'Vos talents seront vus. Une promotion ou une opportunité se profile. Continuez, la lumière est là.',money:'La chance financière monte. Un bonus inattendu arrive. Dépensez bien, mais savourez.',santé:'Corps et esprit en harmonie. Bougez — une promenade au parc fera des merveilles.'},
+fr:{love:'L’amour s’ouvre comme une fleur de printemps. Une personne spéciale approche, et le destin tisse un fil nouveau.',work:'Vos talents seront vus. Une promotion ou une opportunité se profile. Continuez, la lumière est là.',money:'La chance financière monte. Un bonus inattendu arrive. Dépensez bien, mais savourez.',health:'Corps et esprit en harmonie. Bougez — une promenade au parc fera des merveilles.'},
 es:{love:'El amor florece como flor de primavera. Una persona especial se acerca, y el destino teje un hilo nuevo.',work:'Tus talentos serán vistos. Un ascenso u oportunidad se perfila. Sigue, la luz está ahí.',money:'La suerte financiera sube. Un bono inesperado llega. Gasta bien, pero disfruta.',health:'Cuerpo y mente en armonía. Muévete — un paseo en el parque hará maravillas.'}
 }},
 {level:'吉',title:{en:'Good Fortune',zh:'中吉 · 稳中有升',ja:'中吉 · 安定',ko:'중길 · 안정',fr:'Bonne chance',es:'Buena fortuna'},
@@ -316,7 +358,7 @@ function renderSign(sign){
   document.getElementById('signText').textContent=sign.sections[currentLang][currentSection];
   const lang=getLang();
   document.getElementById('sectionLabel').textContent=lang.sec[currentSection];
-  document.getElementById('sectionText').textContent=sign.sections[currentLang][currentSection];
+  document.getElementById('sectionText').textContent='';
   const TONES={soft:()=>currentPet.emoji+' '+(currentLang==='zh'?'我听到了，别急，慢慢来。':'I hear you. Take it slow, okay.'),energetic:()=>currentPet.emoji+' '+(currentLang==='zh'?'冲啊！这签说明你离好事很近！':'Go for it! This sign says good things are near!'),cute:()=>currentPet.emoji+' '+(currentLang==='zh'?'呜…有点小考验，但我会一直陪着你的！':'Aw, a little test, but I\'ll be right here with you!'),gentle:()=>currentPet.emoji+' '+(currentLang==='zh'?'嗯，我懂。深呼吸，一切都会好起来的。':'Mm, I get it. Breathe deep, everything will be okay.'),calm:()=>currentPet.emoji+' '+(currentLang==='zh'?'水往低处流，顺势而为。':'Water flows downhill. Go with the current.'),playful:()=>currentPet.emoji+' '+(currentLang==='zh'?'嘎嘎嘎！别太认真啦，签文是参考，开心最重要！':'Quack quack! Don\'t take it too seriously, the sign\'s just a guide — be happy!'),wise:()=>currentPet.emoji+' '+(currentLang==='zh'?'万物有时，你的时机未到，静心等候。':'All things have their time. Yours hasn\'t come yet. Wait in stillness.'),witty:()=>currentPet.emoji+' '+(currentLang==='zh'?'哈哈，这签我熟。翻译一下：你没那么惨，真的。':'Haha, I know this one. Translation: you\'re not as doomed as you think. Really.')};
   const dialog=TONES[currentPet.tone]();
   document.getElementById('petDialog').style.display='block';
@@ -329,9 +371,6 @@ function switchTone(){
   const tones=['soft','energetic','cute','gentle','calm','playful','wise','witty'];
   const cur=tones.indexOf(currentPet.tone);
   currentPet.tone=tones[(cur+1)%tones.length];
-  document.querySelectorAll('.pet-btn').forEach(b=>{
-    b.querySelector('span').nextSibling.textContent=PETS.find(p=>p.id===b.dataset.id).name;
-  });
   if(currentSign)renderSign(currentSign);
 }
 
